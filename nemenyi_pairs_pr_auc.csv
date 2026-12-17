@@ -1,0 +1,325 @@
+dataset,imb,classifier,target,a,b,p_nemenyi
+PaySim,1:100,lr,1:10,adasyn 1:10,baseline,1.1792793408460511e-09
+PaySim,1:100,lr,1:10,adasyn 1:10,rus 1:10,0.10685867063645749
+PaySim,1:100,lr,1:10,adasyn 1:10,smote 1:10,0.00024027049614139262
+PaySim,1:100,lr,1:10,baseline,rus 1:10,0.00024027049614139262
+PaySim,1:100,lr,1:10,baseline,smote 1:10,0.10685867063645749
+PaySim,1:100,lr,1:10,rus 1:10,smote 1:10,0.2552315983375366
+PaySim,1:100,lr,1:5,adasyn 1:5,baseline,1.1792793408460511e-09
+PaySim,1:100,lr,1:5,adasyn 1:5,rus 1:5,0.03627025196828504
+PaySim,1:100,lr,1:5,adasyn 1:5,smote 1:5,0.0013487408867873807
+PaySim,1:100,lr,1:5,baseline,rus 1:5,0.0013487408867873807
+PaySim,1:100,lr,1:5,baseline,smote 1:5,0.03627025196828504
+PaySim,1:100,lr,1:5,rus 1:5,smote 1:5,0.7551849152966882
+PaySim,1:100,lr,1:1,adasyn 1:1,baseline,1.1792793408460511e-09
+PaySim,1:100,lr,1:1,adasyn 1:1,rus 1:1,0.03627025196828504
+PaySim,1:100,lr,1:1,adasyn 1:1,smote 1:1,0.0013487408867873807
+PaySim,1:100,lr,1:1,baseline,rus 1:1,0.0013487408867873807
+PaySim,1:100,lr,1:1,baseline,smote 1:1,0.03627025196828504
+PaySim,1:100,lr,1:1,rus 1:1,smote 1:1,0.7551849152966882
+PaySim,1:100,xgb,1:10,adasyn 1:10,baseline,0.03627025196828504
+PaySim,1:100,xgb,1:10,adasyn 1:10,rus 1:10,0.024183315325563726
+PaySim,1:100,xgb,1:10,adasyn 1:10,smote 1:10,0.4042596701014515
+PaySim,1:100,xgb,1:10,baseline,rus 1:10,2.083079845283109e-07
+PaySim,1:100,xgb,1:10,baseline,smote 1:10,0.6700917744971511
+PaySim,1:100,xgb,1:10,rus 1:10,smote 1:10,6.874546153956551e-05
+PaySim,1:100,xgb,1:5,adasyn 1:5,baseline,0.0004358093217303738
+PaySim,1:100,xgb,1:5,adasyn 1:5,rus 1:5,0.10685867063645749
+PaySim,1:100,xgb,1:5,adasyn 1:5,smote 1:5,0.19554429951985153
+PaySim,1:100,xgb,1:5,baseline,rus 1:5,2.9336040263672203e-09
+PaySim,1:100,xgb,1:5,baseline,smote 1:5,0.19554429951985153
+PaySim,1:100,xgb,1:5,rus 1:5,smote 1:5,0.00012981724532679095
+PaySim,1:100,xgb,1:1,adasyn 1:1,baseline,0.00012981724532679095
+PaySim,1:100,xgb,1:1,adasyn 1:1,rus 1:1,0.14627148104765975
+PaySim,1:100,xgb,1:1,adasyn 1:1,smote 1:1,0.14627148104765975
+PaySim,1:100,xgb,1:1,baseline,rus 1:1,1.1792793408460511e-09
+PaySim,1:100,xgb,1:1,baseline,smote 1:1,0.14627148104765975
+PaySim,1:100,xgb,1:1,rus 1:1,smote 1:1,0.00012981724532679095
+PaySim,1:1000,lr,1:10,adasyn 1:10,baseline,0.14627148104765975
+PaySim,1:1000,lr,1:10,adasyn 1:10,rus 1:10,0.8311718485877945
+PaySim,1:1000,lr,1:10,adasyn 1:10,smote 1:10,0.974348567046667
+PaySim,1:1000,lr,1:10,baseline,rus 1:10,0.015772164664000554
+PaySim,1:1000,lr,1:10,baseline,smote 1:10,0.05319457543950579
+PaySim,1:1000,lr,1:10,rus 1:10,smote 1:10,0.9743485670466667
+PaySim,1:1000,lr,1:5,adasyn 1:5,baseline,0.14627148104765975
+PaySim,1:1000,lr,1:5,adasyn 1:5,rus 1:5,0.49036940998054956
+PaySim,1:1000,lr,1:5,adasyn 1:5,smote 1:5,0.7551849152966889
+PaySim,1:1000,lr,1:5,baseline,rus 1:5,0.002300502938198834
+PaySim,1:1000,lr,1:5,baseline,smote 1:5,0.010064652949643649
+PaySim,1:1000,lr,1:5,rus 1:5,smote 1:5,0.9743485670466667
+PaySim,1:1000,lr,1:1,adasyn 1:1,baseline,0.003842920111632009
+PaySim,1:1000,lr,1:1,adasyn 1:1,rus 1:1,0.6700917744971508
+PaySim,1:1000,lr,1:1,adasyn 1:1,smote 1:1,0.8311718485877941
+PaySim,1:1000,lr,1:1,baseline,rus 1:1,3.5684532845636774e-05
+PaySim,1:1000,lr,1:1,baseline,smote 1:1,0.00012981724532679095
+PaySim,1:1000,lr,1:1,rus 1:1,smote 1:1,0.9921122467233938
+PaySim,1:1000,xgb,1:10,adasyn 1:10,baseline,0.00012981724532679095
+PaySim,1:1000,xgb,1:10,adasyn 1:10,rus 1:10,0.14627148104765975
+PaySim,1:1000,xgb,1:10,adasyn 1:10,smote 1:10,0.14627148104765975
+PaySim,1:1000,xgb,1:10,baseline,rus 1:10,1.1792793408460511e-09
+PaySim,1:1000,xgb,1:10,baseline,smote 1:10,0.14627148104765975
+PaySim,1:1000,xgb,1:10,rus 1:10,smote 1:10,0.00012981724532679095
+PaySim,1:1000,xgb,1:5,adasyn 1:5,baseline,0.00012981724532679095
+PaySim,1:1000,xgb,1:5,adasyn 1:5,rus 1:5,0.14627148104765975
+PaySim,1:1000,xgb,1:5,adasyn 1:5,smote 1:5,0.14627148104765975
+PaySim,1:1000,xgb,1:5,baseline,rus 1:5,1.1792793408460511e-09
+PaySim,1:1000,xgb,1:5,baseline,smote 1:5,0.14627148104765975
+PaySim,1:1000,xgb,1:5,rus 1:5,smote 1:5,0.00012981724532679095
+PaySim,1:1000,xgb,1:1,adasyn 1:1,baseline,0.00024027049614139262
+PaySim,1:1000,xgb,1:1,adasyn 1:1,rus 1:1,0.10685867063645749
+PaySim,1:1000,xgb,1:1,adasyn 1:1,smote 1:1,0.2552315983375366
+PaySim,1:1000,xgb,1:1,baseline,rus 1:1,1.1792793408460511e-09
+PaySim,1:1000,xgb,1:1,baseline,smote 1:1,0.10685867063645749
+PaySim,1:1000,xgb,1:1,rus 1:1,smote 1:1,0.00024027049614139262
+PaySim,1:500,lr,1:10,adasyn 1:10,baseline,1.1792793408460511e-09
+PaySim,1:500,lr,1:10,adasyn 1:10,rus 1:10,0.03627025196828504
+PaySim,1:500,lr,1:10,adasyn 1:10,smote 1:10,0.0013487408867873807
+PaySim,1:500,lr,1:10,baseline,rus 1:10,0.0013487408867873807
+PaySim,1:500,lr,1:10,baseline,smote 1:10,0.03627025196828504
+PaySim,1:500,lr,1:10,rus 1:10,smote 1:10,0.7551849152966882
+PaySim,1:500,lr,1:5,adasyn 1:5,baseline,7.156103265515412e-09
+PaySim,1:500,lr,1:5,adasyn 1:5,rus 1:5,0.03627025196828504
+PaySim,1:500,lr,1:5,adasyn 1:5,smote 1:5,0.024183315325563726
+PaySim,1:500,lr,1:5,baseline,rus 1:5,0.003842920111632009
+PaySim,1:500,lr,1:5,baseline,smote 1:5,0.006285692082823702
+PaySim,1:500,lr,1:5,rus 1:5,smote 1:5,0.9989916864685192
+PaySim,1:500,lr,1:1,adasyn 1:1,baseline,6.874546153956551e-05
+PaySim,1:500,lr,1:1,adasyn 1:1,rus 1:1,0.9989916864685192
+PaySim,1:500,lr,1:1,adasyn 1:1,smote 1:1,0.9422453901938397
+PaySim,1:500,lr,1:1,baseline,rus 1:1,3.5684532845636774e-05
+PaySim,1:500,lr,1:1,baseline,smote 1:1,0.0007745714595696063
+PaySim,1:500,lr,1:1,rus 1:1,smote 1:1,0.8943255121281807
+PaySim,1:500,xgb,1:10,adasyn 1:10,baseline,0.00012981724532679095
+PaySim,1:500,xgb,1:10,adasyn 1:10,rus 1:10,0.14627148104765975
+PaySim,1:500,xgb,1:10,adasyn 1:10,smote 1:10,0.14627148104765975
+PaySim,1:500,xgb,1:10,baseline,rus 1:10,1.1792793408460511e-09
+PaySim,1:500,xgb,1:10,baseline,smote 1:10,0.14627148104765975
+PaySim,1:500,xgb,1:10,rus 1:10,smote 1:10,0.00012981724532679095
+PaySim,1:500,xgb,1:5,adasyn 1:5,baseline,0.00012981724532679095
+PaySim,1:500,xgb,1:5,adasyn 1:5,rus 1:5,0.14627148104765975
+PaySim,1:500,xgb,1:5,adasyn 1:5,smote 1:5,0.14627148104765975
+PaySim,1:500,xgb,1:5,baseline,rus 1:5,1.1792793408460511e-09
+PaySim,1:500,xgb,1:5,baseline,smote 1:5,0.14627148104765975
+PaySim,1:500,xgb,1:5,rus 1:5,smote 1:5,0.00012981724532679095
+PaySim,1:500,xgb,1:1,adasyn 1:1,baseline,0.00024027049614139262
+PaySim,1:500,xgb,1:1,adasyn 1:1,rus 1:1,0.10685867063645749
+PaySim,1:500,xgb,1:1,adasyn 1:1,smote 1:1,0.2552315983375366
+PaySim,1:500,xgb,1:1,baseline,rus 1:1,1.1792793408460511e-09
+PaySim,1:500,xgb,1:1,baseline,smote 1:1,0.10685867063645749
+PaySim,1:500,xgb,1:1,rus 1:1,smote 1:1,0.00024027049614139262
+PaySim_saldo,1:100,lr,1:10,adasyn 1:10,baseline,0.0007745714595696063
+PaySim_saldo,1:100,lr,1:10,adasyn 1:10,rus 1:10,0.9989916864685192
+PaySim_saldo,1:100,lr,1:10,adasyn 1:10,smote 1:10,0.9921122467233938
+PaySim_saldo,1:100,lr,1:10,baseline,rus 1:10,0.0013487408867873807
+PaySim_saldo,1:100,lr,1:10,baseline,smote 1:10,0.002300502938198834
+PaySim_saldo,1:100,lr,1:10,rus 1:10,smote 1:10,0.9989916864685192
+PaySim_saldo,1:100,lr,1:5,adasyn 1:5,baseline,0.00024027049614139262
+PaySim_saldo,1:100,lr,1:5,adasyn 1:5,rus 1:5,0.8311718485877941
+PaySim_saldo,1:100,lr,1:5,adasyn 1:5,smote 1:5,0.9989916864685192
+PaySim_saldo,1:100,lr,1:5,baseline,rus 1:5,0.006285692082823702
+PaySim_saldo,1:100,lr,1:5,baseline,smote 1:5,0.00012981724532679095
+PaySim_saldo,1:100,lr,1:5,rus 1:5,smote 1:5,0.7551849152966882
+PaySim_saldo,1:100,lr,1:1,adasyn 1:1,baseline,4.43082298440256e-06
+PaySim_saldo,1:100,lr,1:1,adasyn 1:1,rus 1:1,0.4042596701014517
+PaySim_saldo,1:100,lr,1:1,adasyn 1:1,smote 1:1,0.9422453901938398
+PaySim_saldo,1:100,lr,1:1,baseline,rus 1:1,0.003842920111632009
+PaySim_saldo,1:100,lr,1:1,baseline,smote 1:1,6.874546153956551e-05
+PaySim_saldo,1:100,lr,1:1,rus 1:1,smote 1:1,0.7551849152966885
+PaySim_saldo,1:100,xgb,1:10,adasyn 1:10,baseline,0.10685867063645749
+PaySim_saldo,1:100,xgb,1:10,adasyn 1:10,rus 1:10,4.43082298440256e-06
+PaySim_saldo,1:100,xgb,1:10,adasyn 1:10,smote 1:10,0.9989916864685192
+PaySim_saldo,1:100,xgb,1:10,baseline,rus 1:10,0.03627025196828504
+PaySim_saldo,1:100,xgb,1:10,baseline,smote 1:10,0.07626631711884357
+PaySim_saldo,1:100,xgb,1:10,rus 1:10,smote 1:10,2.1249058198558046e-06
+PaySim_saldo,1:100,xgb,1:5,adasyn 1:5,baseline,0.4042596701014515
+PaySim_saldo,1:100,xgb,1:5,adasyn 1:5,rus 1:5,6.874546153956551e-05
+PaySim_saldo,1:100,xgb,1:5,adasyn 1:5,smote 1:5,0.6700917744971511
+PaySim_saldo,1:100,xgb,1:5,baseline,rus 1:5,0.024183315325563726
+PaySim_saldo,1:100,xgb,1:5,baseline,smote 1:5,0.03627025196828504
+PaySim_saldo,1:100,xgb,1:5,rus 1:5,smote 1:5,2.083079845283109e-07
+PaySim_saldo,1:100,xgb,1:1,adasyn 1:1,baseline,0.49036940998054956
+PaySim_saldo,1:100,xgb,1:1,adasyn 1:1,rus 1:1,0.00012981724532679095
+PaySim_saldo,1:100,xgb,1:1,adasyn 1:1,smote 1:1,0.49036940998054956
+PaySim_saldo,1:100,xgb,1:1,baseline,rus 1:1,0.024183315325563726
+PaySim_saldo,1:100,xgb,1:1,baseline,smote 1:1,0.02418331532556406
+PaySim_saldo,1:100,xgb,1:1,rus 1:1,smote 1:1,9.235490139314351e-08
+PaySim_saldo,1:1000,lr,1:10,adasyn 1:10,baseline,0.002300502938198834
+PaySim_saldo,1:1000,lr,1:10,adasyn 1:10,rus 1:10,0.7551849152966885
+PaySim_saldo,1:1000,lr,1:10,adasyn 1:10,smote 1:10,0.9422453901938398
+PaySim_saldo,1:1000,lr,1:10,baseline,rus 1:10,3.5684532845636774e-05
+PaySim_saldo,1:1000,lr,1:10,baseline,smote 1:10,0.00024027049614139262
+PaySim_saldo,1:1000,lr,1:10,rus 1:10,smote 1:10,0.9743485670466668
+PaySim_saldo,1:1000,lr,1:5,adasyn 1:5,baseline,0.0007745714595696063
+PaySim_saldo,1:1000,lr,1:5,adasyn 1:5,rus 1:5,1.0
+PaySim_saldo,1:1000,lr,1:5,adasyn 1:5,smote 1:5,0.8943255121281809
+PaySim_saldo,1:1000,lr,1:5,baseline,rus 1:5,0.0007745714595696063
+PaySim_saldo,1:1000,lr,1:5,baseline,smote 1:5,3.5684532845636774e-05
+PaySim_saldo,1:1000,lr,1:5,rus 1:5,smote 1:5,0.8943255121281809
+PaySim_saldo,1:1000,lr,1:1,adasyn 1:1,baseline,2.083079845283109e-07
+PaySim_saldo,1:1000,lr,1:1,adasyn 1:1,rus 1:1,0.32516723863325425
+PaySim_saldo,1:1000,lr,1:1,adasyn 1:1,smote 1:1,0.14627148104765975
+PaySim_saldo,1:1000,lr,1:1,baseline,rus 1:1,0.0007745714595696063
+PaySim_saldo,1:1000,lr,1:1,baseline,smote 1:1,0.003842920111632009
+PaySim_saldo,1:1000,lr,1:1,rus 1:1,smote 1:1,0.974348567046667
+PaySim_saldo,1:1000,xgb,1:10,adasyn 1:10,baseline,0.974348567046667
+PaySim_saldo,1:1000,xgb,1:10,adasyn 1:10,rus 1:10,0.002300502938198834
+PaySim_saldo,1:1000,xgb,1:10,adasyn 1:10,smote 1:10,0.053194575439505565
+PaySim_saldo,1:1000,xgb,1:10,baseline,rus 1:10,0.010064652949643649
+PaySim_saldo,1:1000,xgb,1:10,baseline,smote 1:10,0.015772164664000554
+PaySim_saldo,1:1000,xgb,1:10,rus 1:10,smote 1:10,7.156103265515412e-09
+PaySim_saldo,1:1000,xgb,1:5,adasyn 1:5,baseline,1.0
+PaySim_saldo,1:1000,xgb,1:5,adasyn 1:5,rus 1:5,0.003842920111632009
+PaySim_saldo,1:1000,xgb,1:5,adasyn 1:5,smote 1:5,0.05319457543950579
+PaySim_saldo,1:1000,xgb,1:5,baseline,rus 1:5,0.003842920111632009
+PaySim_saldo,1:1000,xgb,1:5,baseline,smote 1:5,0.05319457543950579
+PaySim_saldo,1:1000,xgb,1:5,rus 1:5,smote 1:5,1.7117652739706557e-08
+PaySim_saldo,1:1000,xgb,1:1,adasyn 1:1,baseline,0.49036940998054956
+PaySim_saldo,1:1000,xgb,1:1,adasyn 1:1,rus 1:1,0.010064652949643649
+PaySim_saldo,1:1000,xgb,1:1,adasyn 1:1,smote 1:1,0.19554429951985153
+PaySim_saldo,1:1000,xgb,1:1,baseline,rus 1:1,3.5684532845636774e-05
+PaySim_saldo,1:1000,xgb,1:1,baseline,smote 1:1,0.9422453901938398
+PaySim_saldo,1:1000,xgb,1:1,rus 1:1,smote 1:1,2.1249058198558046e-06
+PaySim_saldo,1:500,lr,1:10,adasyn 1:10,baseline,0.6700917744971511
+PaySim_saldo,1:500,lr,1:10,adasyn 1:10,rus 1:10,0.015772164664000554
+PaySim_saldo,1:500,lr,1:10,adasyn 1:10,smote 1:10,0.002300502938198834
+PaySim_saldo,1:500,lr,1:10,baseline,rus 1:10,0.00024027049614139262
+PaySim_saldo,1:500,lr,1:10,baseline,smote 1:10,1.8158433609638536e-05
+PaySim_saldo,1:500,lr,1:10,rus 1:10,smote 1:10,0.9422453901938397
+PaySim_saldo,1:500,lr,1:5,adasyn 1:5,baseline,0.49036940998054956
+PaySim_saldo,1:500,lr,1:5,adasyn 1:5,rus 1:5,0.03627025196828504
+PaySim_saldo,1:500,lr,1:5,adasyn 1:5,smote 1:5,0.00024027049614139262
+PaySim_saldo,1:500,lr,1:5,baseline,rus 1:5,0.00024027049614139262
+PaySim_saldo,1:500,lr,1:5,baseline,smote 1:5,2.083079845283109e-07
+PaySim_saldo,1:500,lr,1:5,rus 1:5,smote 1:5,0.49036940998054923
+PaySim_saldo,1:500,lr,1:1,adasyn 1:1,baseline,0.015772164664000554
+PaySim_saldo,1:500,lr,1:1,adasyn 1:1,rus 1:1,0.25523159833753617
+PaySim_saldo,1:500,lr,1:1,adasyn 1:1,smote 1:1,0.1955442995198513
+PaySim_saldo,1:500,lr,1:1,baseline,rus 1:1,9.05880817658744e-06
+PaySim_saldo,1:500,lr,1:1,baseline,smote 1:1,4.43082298440256e-06
+PaySim_saldo,1:500,lr,1:1,rus 1:1,smote 1:1,0.9989916864685192
+PaySim_saldo,1:500,xgb,1:10,adasyn 1:10,baseline,0.10685867063645749
+PaySim_saldo,1:500,xgb,1:10,adasyn 1:10,rus 1:10,0.00012981724532679095
+PaySim_saldo,1:500,xgb,1:10,adasyn 1:10,smote 1:10,0.32516723863325503
+PaySim_saldo,1:500,xgb,1:10,baseline,rus 1:10,0.1955442995198513
+PaySim_saldo,1:500,xgb,1:10,baseline,smote 1:10,0.0004358093217303738
+PaySim_saldo,1:500,xgb,1:10,rus 1:10,smote 1:10,1.7117652739706557e-08
+PaySim_saldo,1:500,xgb,1:5,adasyn 1:5,baseline,0.2552315983375366
+PaySim_saldo,1:500,xgb,1:5,adasyn 1:5,rus 1:5,0.00024027049614139262
+PaySim_saldo,1:500,xgb,1:5,adasyn 1:5,smote 1:5,0.10685867063645749
+PaySim_saldo,1:500,xgb,1:5,baseline,rus 1:5,0.10685867063645749
+PaySim_saldo,1:500,xgb,1:5,baseline,smote 1:5,0.00024027049614139262
+PaySim_saldo,1:500,xgb,1:5,rus 1:5,smote 1:5,1.1792793408460511e-09
+PaySim_saldo,1:500,xgb,1:1,adasyn 1:1,baseline,0.9921122467233938
+PaySim_saldo,1:500,xgb,1:1,adasyn 1:1,rus 1:1,0.002300502938198834
+PaySim_saldo,1:500,xgb,1:1,adasyn 1:1,smote 1:1,0.07626631711884357
+PaySim_saldo,1:500,xgb,1:1,baseline,rus 1:1,0.006285692082823702
+PaySim_saldo,1:500,xgb,1:1,baseline,smote 1:1,0.03627025196828504
+PaySim_saldo,1:500,xgb,1:1,rus 1:1,smote 1:1,1.7117652739706557e-08
+ULB,1:100,lr,1:10,adasyn 1:10,baseline,0.32516723863325503
+ULB,1:100,lr,1:10,adasyn 1:10,rus 1:10,0.9743485670466667
+ULB,1:100,lr,1:10,adasyn 1:10,smote 1:10,0.7551849152966882
+ULB,1:100,lr,1:10,baseline,rus 1:10,0.5803212897899546
+ULB,1:100,lr,1:10,baseline,smote 1:10,0.894325512128181
+ULB,1:100,lr,1:10,rus 1:10,smote 1:10,0.9422453901938398
+ULB,1:100,lr,1:5,adasyn 1:5,baseline,0.03627025196828504
+ULB,1:100,lr,1:5,adasyn 1:5,rus 1:5,0.9989916864685192
+ULB,1:100,lr,1:5,adasyn 1:5,smote 1:5,0.024183315325563726
+ULB,1:100,lr,1:5,baseline,rus 1:5,0.024183315325563837
+ULB,1:100,lr,1:5,baseline,smote 1:5,0.9989916864685192
+ULB,1:100,lr,1:5,rus 1:5,smote 1:5,0.015772164664000554
+ULB,1:100,lr,1:1,adasyn 1:1,baseline,0.024183315325563726
+ULB,1:100,lr,1:1,adasyn 1:1,rus 1:1,0.053194575439505676
+ULB,1:100,lr,1:1,adasyn 1:1,smote 1:1,0.32516723863325425
+ULB,1:100,lr,1:1,baseline,rus 1:1,4.6072239812122717e-07
+ULB,1:100,lr,1:1,baseline,smote 1:1,0.6700917744971511
+ULB,1:100,lr,1:1,rus 1:1,smote 1:1,0.00012981724532679095
+ULB,1:100,xgb,1:10,adasyn 1:10,baseline,0.32516723863325503
+ULB,1:100,xgb,1:10,adasyn 1:10,rus 1:10,0.9921122467233937
+ULB,1:100,xgb,1:10,adasyn 1:10,smote 1:10,0.1068586706364576
+ULB,1:100,xgb,1:10,baseline,rus 1:10,0.1955442995198513
+ULB,1:100,xgb,1:10,baseline,smote 1:10,0.9422453901938398
+ULB,1:100,xgb,1:10,rus 1:10,smote 1:10,0.053194575439505676
+ULB,1:100,xgb,1:5,adasyn 1:5,baseline,0.49036940998054956
+ULB,1:100,xgb,1:5,adasyn 1:5,rus 1:5,0.7551849152966882
+ULB,1:100,xgb,1:5,adasyn 1:5,smote 1:5,0.14627148104765975
+ULB,1:100,xgb,1:5,baseline,rus 1:5,0.07626631711884357
+ULB,1:100,xgb,1:5,baseline,smote 1:5,0.8943255121281807
+ULB,1:100,xgb,1:5,rus 1:5,smote 1:5,0.010064652949643649
+ULB,1:100,xgb,1:1,adasyn 1:1,baseline,0.1068586706364576
+ULB,1:100,xgb,1:1,adasyn 1:1,rus 1:1,0.053194575439505565
+ULB,1:100,xgb,1:1,adasyn 1:1,smote 1:1,0.32516723863325503
+ULB,1:100,xgb,1:1,baseline,rus 1:1,9.05880817658744e-06
+ULB,1:100,xgb,1:1,baseline,smote 1:1,0.9422453901938398
+ULB,1:100,xgb,1:1,rus 1:1,smote 1:1,0.00012981724532679095
+ULB,1:1000,lr,1:10,adasyn 1:10,baseline,0.25523159833753617
+ULB,1:1000,lr,1:10,adasyn 1:10,rus 1:10,0.14627148104765952
+ULB,1:1000,lr,1:10,adasyn 1:10,smote 1:10,0.02418331532556406
+ULB,1:1000,lr,1:10,baseline,rus 1:10,0.0004358093217303738
+ULB,1:1000,lr,1:10,baseline,smote 1:10,0.7551849152966889
+ULB,1:1000,lr,1:10,rus 1:10,smote 1:10,4.43082298440256e-06
+ULB,1:1000,lr,1:5,adasyn 1:5,baseline,0.25523159833753617
+ULB,1:1000,lr,1:5,adasyn 1:5,rus 1:5,0.10685867063645749
+ULB,1:1000,lr,1:5,adasyn 1:5,smote 1:5,0.25523159833753617
+ULB,1:1000,lr,1:5,baseline,rus 1:5,0.00024027049614139262
+ULB,1:1000,lr,1:5,baseline,smote 1:5,1.0
+ULB,1:1000,lr,1:5,rus 1:5,smote 1:5,0.00024027049614139262
+ULB,1:1000,lr,1:1,adasyn 1:1,baseline,0.8943255121281807
+ULB,1:1000,lr,1:1,adasyn 1:1,rus 1:1,0.00024027049614139262
+ULB,1:1000,lr,1:1,adasyn 1:1,smote 1:1,0.9921122467233938
+ULB,1:1000,lr,1:1,baseline,rus 1:1,9.05880817658744e-06
+ULB,1:1000,lr,1:1,baseline,smote 1:1,0.7551849152966882
+ULB,1:1000,lr,1:1,rus 1:1,smote 1:1,0.0007745714595696063
+ULB,1:1000,xgb,1:10,adasyn 1:10,baseline,0.8943255121281807
+ULB,1:1000,xgb,1:10,adasyn 1:10,rus 1:10,6.874546153956551e-05
+ULB,1:1000,xgb,1:10,adasyn 1:10,smote 1:10,0.9921122467233938
+ULB,1:1000,xgb,1:10,baseline,rus 1:10,0.0013487408867873807
+ULB,1:1000,xgb,1:10,baseline,smote 1:10,0.9743485670466667
+ULB,1:1000,xgb,1:10,rus 1:10,smote 1:10,0.00024027049614139262
+ULB,1:1000,xgb,1:5,adasyn 1:5,baseline,0.9989916864685192
+ULB,1:1000,xgb,1:5,adasyn 1:5,rus 1:5,0.0004358093217303738
+ULB,1:1000,xgb,1:5,adasyn 1:5,smote 1:5,0.8943255121281807
+ULB,1:1000,xgb,1:5,baseline,rus 1:5,0.00024027049614139262
+ULB,1:1000,xgb,1:5,baseline,smote 1:5,0.9422453901938395
+ULB,1:1000,xgb,1:5,rus 1:5,smote 1:5,1.8158433609638536e-05
+ULB,1:1000,xgb,1:1,adasyn 1:1,baseline,0.6700917744971511
+ULB,1:1000,xgb,1:1,adasyn 1:1,rus 1:1,0.0013487408867873807
+ULB,1:1000,xgb,1:1,adasyn 1:1,smote 1:1,0.9422453901938398
+ULB,1:1000,xgb,1:1,baseline,rus 1:1,9.05880817658744e-06
+ULB,1:1000,xgb,1:1,baseline,smote 1:1,0.9422453901938398
+ULB,1:1000,xgb,1:1,rus 1:1,smote 1:1,0.00012981724532679095
+ULB,1:500,lr,1:10,adasyn 1:10,baseline,0.10685867063645749
+ULB,1:500,lr,1:10,adasyn 1:10,rus 1:10,0.6700917744971511
+ULB,1:500,lr,1:10,adasyn 1:10,smote 1:10,0.19554429951985108
+ULB,1:500,lr,1:10,baseline,rus 1:10,0.003842920111632009
+ULB,1:500,lr,1:10,baseline,smote 1:10,0.9921122467233938
+ULB,1:500,lr,1:10,rus 1:10,smote 1:10,0.010064652949643649
+ULB,1:500,lr,1:5,adasyn 1:5,baseline,0.015772164664000554
+ULB,1:500,lr,1:5,adasyn 1:5,rus 1:5,0.9743485670466668
+ULB,1:500,lr,1:5,adasyn 1:5,smote 1:5,0.1068586706364576
+ULB,1:500,lr,1:5,baseline,rus 1:5,0.003842920111632009
+ULB,1:500,lr,1:5,baseline,smote 1:5,0.8943255121281807
+ULB,1:500,lr,1:5,rus 1:5,smote 1:5,0.03627025196828504
+ULB,1:500,lr,1:1,adasyn 1:1,baseline,0.19554429951985153
+ULB,1:500,lr,1:1,adasyn 1:1,rus 1:1,0.0013487408867873807
+ULB,1:500,lr,1:1,adasyn 1:1,smote 1:1,0.9921122467233938
+ULB,1:500,lr,1:1,baseline,rus 1:1,9.235490139314351e-08
+ULB,1:500,lr,1:1,baseline,smote 1:1,0.1068586706364576
+ULB,1:500,lr,1:1,rus 1:1,smote 1:1,0.003842920111632009
+ULB,1:500,xgb,1:10,adasyn 1:10,baseline,0.7551849152966882
+ULB,1:500,xgb,1:10,adasyn 1:10,rus 1:10,0.010064652949643649
+ULB,1:500,xgb,1:10,adasyn 1:10,smote 1:10,0.25523159833753617
+ULB,1:500,xgb,1:10,baseline,rus 1:10,0.00024027049614139262
+ULB,1:500,xgb,1:10,baseline,smote 1:10,0.8311718485877945
+ULB,1:500,xgb,1:10,rus 1:10,smote 1:10,4.43082298440256e-06
+ULB,1:500,xgb,1:5,adasyn 1:5,baseline,0.4042596701014515
+ULB,1:500,xgb,1:5,adasyn 1:5,rus 1:5,0.015772164664000554
+ULB,1:500,xgb,1:5,adasyn 1:5,smote 1:5,0.10685867063645749
+ULB,1:500,xgb,1:5,baseline,rus 1:5,3.5684532845636774e-05
+ULB,1:500,xgb,1:5,baseline,smote 1:5,0.8943255121281807
+ULB,1:500,xgb,1:5,rus 1:5,smote 1:5,9.992029694760873e-07
+ULB,1:500,xgb,1:1,adasyn 1:1,baseline,0.07626631711884357
+ULB,1:500,xgb,1:1,adasyn 1:1,rus 1:1,0.03627025196828504
+ULB,1:500,xgb,1:1,adasyn 1:1,smote 1:1,0.10685867063645749
+ULB,1:500,xgb,1:1,baseline,rus 1:1,2.1249058198558046e-06
+ULB,1:500,xgb,1:1,baseline,smote 1:1,0.9989916864685192
+ULB,1:500,xgb,1:1,rus 1:1,smote 1:1,4.43082298440256e-06
